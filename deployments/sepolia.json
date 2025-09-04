@@ -1,0 +1,17 @@
+{
+  "network": "sepolia",
+  "deployer": "0xe2c7F510832C654E3Ef4e7664DA4098f2954ae65",
+  "timestamp": "2025-09-02T09:40:48.896Z",
+  "contracts": {
+    "YDToken": "0x550b35496Edb51Ccf230b41b82f98A556cF28771",
+    "Course": "0x239Aafb468cf8AE8faD87E69D992906E1B6a35B0",
+    "ETHYDExchange": "0x732C6178748D8c72AD65a0b6e581d267d453E1d1"
+  },
+  "wallets": {
+    "teamWallet": "0xe2c7F510832C654E3Ef4e7664DA4098f2954ae65",
+    "investorWallet": "0x82E07Dc64fa65929C80Cb57AE4814826c67F36a4",
+    "airdropWallet": "0x247274416bE8299949636bf8AcEBF0e88e99501E",
+    "liquidityWallet": "0xC5E4EEd6C01d0A1561FeC1e394049bE8E530306f",
+    "courseRewardWallet": "0x79ae70455F29da1E0ab28Cb0c1c8DB36D2C4A537"
+  }
+}
